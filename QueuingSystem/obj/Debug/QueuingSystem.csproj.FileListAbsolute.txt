@@ -1,0 +1,10 @@
+C:\Users\asmaa\QueuingSystem\QueuingSystem\bin\Debug\QueuingSystem.exe.config
+C:\Users\asmaa\QueuingSystem\QueuingSystem\bin\Debug\QueuingSystem.exe
+C:\Users\asmaa\QueuingSystem\QueuingSystem\bin\Debug\QueuingSystem.pdb
+C:\Users\asmaa\QueuingSystem\QueuingSystem\obj\Debug\QueuingSystem.csproj.AssemblyReference.cache
+C:\Users\asmaa\QueuingSystem\QueuingSystem\obj\Debug\QueuingSystem.Form1.resources
+C:\Users\asmaa\QueuingSystem\QueuingSystem\obj\Debug\QueuingSystem.Properties.Resources.resources
+C:\Users\asmaa\QueuingSystem\QueuingSystem\obj\Debug\QueuingSystem.csproj.GenerateResource.cache
+C:\Users\asmaa\QueuingSystem\QueuingSystem\obj\Debug\QueuingSystem.csproj.CoreCompileInputs.cache
+C:\Users\asmaa\QueuingSystem\QueuingSystem\obj\Debug\QueuingSystem.exe
+C:\Users\asmaa\QueuingSystem\QueuingSystem\obj\Debug\QueuingSystem.pdb
